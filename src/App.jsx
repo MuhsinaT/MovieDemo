@@ -1,0 +1,22 @@
+import { useState } from 'react'
+import './App.css'
+import {Routes,Route} from 'react-router-dom'
+import Home from './Components/Home/Home'
+import Navbar from './Components/Navbar/Navbar'
+import Details from './Components/Details/Details'
+
+function App() {
+
+  return (
+    <>
+    <Navbar/>
+    <Routes>
+      <Route path='/' element={<Home/>}/>
+      <Route path='/details/:id' element={<Details/>}/>
+    </Routes>
+     
+    </>
+  )
+}
+
+export default App
